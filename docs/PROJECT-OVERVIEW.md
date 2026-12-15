@@ -16,7 +16,7 @@ a Spotify player and an admin page.
 - **Live at:** https://rounds.termanitor07.workers.dev (Cloudflare free plan, no custom domain).
 - **Names:** people see **Term**. It started as a med-school tracker called **Rounds**,
   and that name is still used inside: the Worker, the D1 databases (`rounds-v8` live), cookies,
-  IndexedDB and CSS classes. The GitHub repo is `gvogas/medDashboard`.
+  IndexedDB and CSS classes. The GitHub repo is `gvogas/term`.
 - **Constraints:** everything has to fit Cloudflare's **free tiers**. That means no paid
   plan, no Cloudflare Access, no custom domain, and Workers AI is capped at 10,000
   neurons a day for the whole account.
