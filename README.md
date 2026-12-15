@@ -6,7 +6,7 @@ hand; there is no sign-up page. It runs on free Cloudflare tiers: static files a
 Worker API in front of a D1 (SQLite) database. The live site is
 https://rounds.termanitor07.workers.dev.
 
-The repo is called medDashboard. Inside the code the app is called `rounds` (the Worker,
+Inside the code the app is called `rounds` (the Worker,
 the database, cookies and IndexedDB).
 
 ## Features

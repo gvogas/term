@@ -44,7 +44,7 @@ You do this once per computer. After that, the everyday commands just work.
 1. Install [Node.js](https://nodejs.org) (the LTS version) and [Git](https://git-scm.com).
 2. Get the code and install its tools. Run these in PowerShell:
     ```
-    git clone https://github.com/gvogas/medDashboard.git tracker
+    git clone https://github.com/gvogas/term.git tracker
     cd tracker
     npm install
     ```
