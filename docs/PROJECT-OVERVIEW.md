@@ -81,10 +81,9 @@ flowchart LR
 - **Hosting/deploy:** `wrangler.jsonc`. The **Deploy** workflow (`.github/workflows/deploy.yml`)
   runs checks, secrets, a restore point, remote D1 migrations, a database check, then
   `wrangler deploy`. Cloudflare's own Git build must stay off, since it would deploy the code
-  before the migrations. **Paused since 2026-11-02:** every workflow runs only by hand, so a
-  push to `main` deploys nothing; deploy with `npm run deploy` (see `docs/DEPLOYING.md`).
+  before the migrations. It runs on every push to `main` (see `docs/DEPLOYING.md`).
 - **CI:** GitHub Actions (`.github/workflows/check.yml`) runs `npm run check` (typecheck,
-  tests, build), paused like the rest: run it locally before every push.
+  tests, build). Paused since 2026-11-02, so it runs only by hand: run it locally before every push.
 - **Browser suite:** `npm run e2e` (`e2e/run.mjs`) drives the whole app in Chromium against
   the local Worker with the fake AI: Study Buddy, the shop, a custom buddy, flashcards and
   their keyboard review, and AI cards both ways. It makes and deletes its own account, and
