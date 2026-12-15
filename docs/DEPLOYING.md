@@ -86,10 +86,9 @@ One catch: if you edit the small inline script inside `index.html`, run
 
 ## Deploying
 
-> **Deploy is automatic again since 2026-12-14.** The other workflows are still paused
-> (since 2026-11-02) and run only when started by hand: no checks run on branches or pull
-> requests, so run `npm run check` before merging. Each paused workflow file keeps its old
-> triggers in a comment, to put back when the pause ends.
+> **Deploy and Check are automatic again since 2026-12-14.** The other workflows are still
+> paused (since 2026-11-02) and run only when started by hand. Each paused workflow file keeps
+> its old triggers in a comment, to put back when the pause ends.
 
 GitHub Actions deploys the site (`.github/workflows/deploy.yml`). Each run (on a push to
 `main`) goes, in order, and stops at the first step that fails:
